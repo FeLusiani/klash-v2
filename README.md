@@ -1,8 +1,8 @@
-# Klash
+# Klash v2
 
 Offline-first character tracker for the Klash tabletop game. The app stores characters locally in IndexedDB, supports YAML import/export, and works as a PWA when built.
 
-Public app: https://felusiani.github.io/klash/
+Public app: https://felusiani.github.io/klash-v2/
 
 ## Commands
 
@@ -25,7 +25,7 @@ npm run dev
 Open the local URL shown by Vite. With the configured base path, it is usually:
 
 ```text
-http://localhost:5173/klash/
+http://localhost:5173/klash-v2/
 ```
 
 Test the production build locally:
@@ -39,4 +39,4 @@ npm run preview
 
 - Source lives in `src/`; generated output in `dist/` and `dev-dist/` should not be edited by hand.
 - Character persistence is in `src/lib/db.ts`; app data is reset when `DATA_VERSION` in `src/config/game.ts` changes.
-- GitHub Pages deployment uses the Vite base path `/klash/`.
+- GitHub Pages deployment uses the Vite base path `/klash-v2/`.

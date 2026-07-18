@@ -26,7 +26,7 @@ export class AppDatabase extends Dexie {
     characters!: Table<Character>;
 
     constructor() {
-        super('KlashOffline');
+        super('KlashV2Offline');
 
         // Define schema
         this.version(1).stores({

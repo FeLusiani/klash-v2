@@ -4,15 +4,15 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/klash/',
+  base: '/klash-v2/',
   plugins: [
     react(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['new_daggers.svg', 'favicon.ico', 'apple-touch-icon.png', 'masked-icon.svg'],
       manifest: {
-        name: 'Klash',
-        short_name: 'Klash',
+        name: 'Klash v2',
+        short_name: 'Klash v2',
         description: 'An offline-first Progressive Web App',
         theme_color: '#ffffff',
         display: 'standalone',

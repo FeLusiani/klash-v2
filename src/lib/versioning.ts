@@ -1,7 +1,7 @@
 import { db } from './db';
 import { DATA_VERSION } from '../config/game';
 
-const VERSION_KEY = 'klash_data_version';
+const VERSION_KEY = 'klash_v2_data_version';
 
 /**
  * Checks if the stored data version matches the current app version.
